@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/SkAkramali/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0127-word-ladder](https://github.com/SkAkramali/leetcode/tree/master/0127-word-ladder) |
 | [0721-accounts-merge](https://github.com/SkAkramali/leetcode/tree/master/0721-accounts-merge) |
+| [1844-replace-all-digits-with-characters](https://github.com/SkAkramali/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/SkAkramali/leetcode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/SkAkramali/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/SkAkramali/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
