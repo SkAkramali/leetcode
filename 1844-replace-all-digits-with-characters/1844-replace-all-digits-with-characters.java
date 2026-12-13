@@ -1,6 +1,5 @@
 class Solution {
     public String replaceDigits(String s) {
-        if(s.length() == 1) return s;
         StringBuilder sb = new StringBuilder();
         for(int index = 0; index < s.length(); index++) {
             if((index) % 2 == 0) {
