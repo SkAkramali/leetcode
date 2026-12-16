@@ -12,7 +12,7 @@ class Solution {
                 right[i] = right[i + 1] + 1;
 
 
-        int ans = Math.min(Arrays.stream(left).max().getAsInt() + 1, n);
+        int ans = Math.min(Arrays.stream(right).max().getAsInt() + 1, n);
         for (int i = 1; i < n - 1; i++)
             if (nums[i - 1] <= nums[i + 1])
                 ans = Math.max(ans, left[i - 1] + 1 + right[i + 1]);
