@@ -1,11 +1,16 @@
-with sample as (select e.machine_id, 
-                    s.timestamp - e.timestamp as times 
-                from activity as e
-                join Activity as s on s.machine_id = e.machine_id
-                 and s.process_id = e.process_id and s.activity_type = "end" and e.activity_type = "start"
-
-
-    )
-
-select machine_id, round((sum(times) / count(machine_id)), 3) as processing_time from sample 
-group by machine_id;
+WITH sample AS (
+    SELECT
+        e.machine_id,
+        s.timestamp - e.timestamp AS times
+    FROM Activity e
+    JOIN Activity s
+        ON e.machine_id = s.machine_id
+        AND e.process_id = s.process_id
+    WHERE e.activity_type = 'start'
+      AND s.activity_type = 'end'
+)
+SELECT
+    machine_id,
+    ROUND(AVG(times), 3) AS processing_time
+FROM sample
+GROUP BY machine_id;
