@@ -371,6 +371,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0178-rank-scores](https://github.com/SkAkramali/leetcode/tree/master/0178-rank-scores) |
 | [0184-department-highest-salary](https://github.com/SkAkramali/leetcode/tree/master/0184-department-highest-salary) |
 | [0185-department-top-three-salaries](https://github.com/SkAkramali/leetcode/tree/master/0185-department-top-three-salaries) |
+| [0262-trips-and-users](https://github.com/SkAkramali/leetcode/tree/master/0262-trips-and-users) |
 | [0550-game-play-analysis-iv](https://github.com/SkAkramali/leetcode/tree/master/0550-game-play-analysis-iv) |
 | [0584-find-customer-referee](https://github.com/SkAkramali/leetcode/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/SkAkramali/leetcode/tree/master/0595-big-countries) |
